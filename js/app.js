@@ -72,15 +72,23 @@
     useEffect(() => {
       if (!supabase) { setAuthReady(true); return; }
       let alive = true;
+      let currentUserId = null;
       supabase.auth.getSession().then(({ data }) => {
         if (!alive) return;
+        currentUserId = data.session?.user?.id || null;
         setSession(data.session);
         setAuthReady(true);
       });
       const { data: listener } = supabase.auth.onAuthStateChange((_event, nextSession) => {
+        const nextUserId = nextSession?.user?.id || null;
         setSession(nextSession);
-        setCollection({});
-        setSelectedYear(null);
+        // Atualização/renovação do token não deve reiniciar a navegação.
+        // Só limpa a tela e os dados quando a conta muda ou sai.
+        if (nextUserId !== currentUserId) {
+          currentUserId = nextUserId;
+          setCollection({});
+          setSelectedYear(null);
+        }
       });
       return () => { alive = false; listener.subscription.unsubscribe(); };
     }, []);
