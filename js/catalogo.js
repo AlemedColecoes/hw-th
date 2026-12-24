@@ -3,11 +3,11 @@
     window.initialMiniaturesByYear = {
         2027: {
             super: [
-                { id: 1, name: "", image: "img/2027/sth01.jpg" },
-                { id: 2, name: "", image: "img/2027/sth02.jpg" },
-                { id: 3, name: "", image: "img/2027/sth03.jpg" },
-                { id: 4, name: "", image: "img/2027/sth04.jpg" },
-                { id: 5, name: "", image: "img/2027/sth05.jpg" },
+                { id: 1, name: "El Segundo Coupe", image: "img/2027/sth02.jpg" },
+                { id: 2, name: "High-Tail Chaser", image: "img/2027/sth01.jpg" },
+                { id: 3, name: "GT Hunter", image: "img/2027/sth03.jpg" },
+                { id: 4, name: "72 Chevy LUV", image: "img/2027/sth04.jpg" },
+                { id: 5, name: "Hiway Hauler 2", image: "img/2027/sth05.jpg" },
                 { id: 6, name: "", image: "img/2027/sth06.jpg" },
                 { id: 7, name: "", image: "img/2027/sth00.jpg" },
                 { id: 8, name: "", image: "img/2027/sth00.jpg" },
