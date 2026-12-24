@@ -3,11 +3,11 @@
     window.initialMiniaturesByYear = {
         2027: {
             super: [
-                { id: 1, name: "64 Lincoln Continental", image: "img/2027/th01.jpg" },
-                { id: 2, name: "Aston Martin DB5 Safari ", image: "img/2027/th02.jpg" },
-                { id: 3, name: "87 Dodge D100", image: "img/2027/th03.jpg" },
-                { id: 4, name: "88 Mitsubishi Starion", image: "img/2027/th00.jpg" },
-                { id: 5, name: "Ferrari 12 Cilindri", image: "img/2027/th00.jpg" },
+                { id: 1, name: "64 Lincoln Continental", image: "img/2027/sth01.jpg" },
+                { id: 2, name: "Aston Martin DB5 Safari ", image: "img/2027/sth02.jpg" },
+                { id: 3, name: "87 Dodge D100", image: "img/2027/sth03.jpg" },
+                { id: 4, name: "88 Mitsubishi Starion", image: "img/2027/sth04.jpg" },
+                { id: 5, name: "Ferrari 12 Cilindri", image: "img/2027/sth04.jpg" },
                 { id: 6, name: "Porsche 911 Carrera T", image: "img/2027/sth06.jpg" },
                 { id: 7, name: "67 Shelby GT500", image: "img/2027/sth07.jpg" },
                 { id: 8, name: "", image: "img/2027/sth00.jpg" },
@@ -20,11 +20,11 @@
                 { id: 15, name: "", image: "img/2027/sth00.jpg" },
             ],
             regular: [
-                { id: 1, name: "El Segundo Coupe", image: "img/2027/sth02.jpg" },
-                { id: 2, name: "High-Tail Chaser", image: "img/2027/sth01.jpg" },
-                { id: 3, name: "GT Hunter", image: "img/2027/sth03.jpg" },
-                { id: 4, name: "72 Chevy LUV", image: "img/2027/sth04.jpg" },
-                { id: 5, name: "Hiway Hauler 2", image: "img/2027/sth05.jpg" },
+                { id: 1, name: "El Segundo Coupe", image: "img/2027/th02.jpg" },
+                { id: 2, name: "High-Tail Chaser", image: "img/2027/th01.jpg" },
+                { id: 3, name: "GT Hunter", image: "img/2027/th03.jpg" },
+                { id: 4, name: "72 Chevy LUV", image: "img/2027/th04.jpg" },
+                { id: 5, name: "Hiway Hauler 2", image: "img/2027/th05.jpg" },
                 { id: 6, name: "", image: "img/2027/th00.jpg" },
                 { id: 7, name: "", image: "img/2027/th00.jpg" },
                 { id: 8, name: "", image: "img/2027/th00.jpg" },
