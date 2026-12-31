@@ -606,13 +606,21 @@
                           h('div', { className: 'h-full bg-emerald-500', style: { width: yearPct + '%' } })
                         ),
                         h('div', { className: 'space-y-2 w-full' },
-                          h('button', { type: 'button', onClick: () => navigateToYear(year, 'super'), className: 'w-full bg-amber-300 hover:bg-amber-400 text-slate-950 rounded-xl py-2.5 px-3 text-xs font-bold flex items-center justify-between' },
-                            h('span', null, 'SUPER T-HUNT'),
-                            h('span', null, so + ' / ' + sc)
+                          h('button', {
+                            type: 'button',
+                            onClick: () => navigateToYear(year, 'super'),
+                            className: 'w-full bg-amber-300 hover:bg-amber-400 text-slate-950 rounded-xl py-2.5 px-3 text-xs font-bold flex flex-col items-center justify-center gap-0.5'
+                          },
+                            h('span', { className: 'whitespace-nowrap' }, 'SUPER T-HUNT'),
+                            h('span', { className: 'tabular-nums opacity-90' }, so + ' / ' + sc)
                           ),
-                          !old && h('button', { type: 'button', onClick: () => navigateToYear(year, 'regular'), className: 'w-full bg-slate-200 hover:bg-slate-300 text-slate-900 rounded-xl py-2.5 px-3 text-xs font-bold flex items-center justify-between' },
-                            h('span', null, 'REGULAR T-HUNT'),
-                            h('span', null, ro + ' / ' + rc)
+                          !old && h('button', {
+                            type: 'button',
+                            onClick: () => navigateToYear(year, 'regular'),
+                            className: 'w-full bg-slate-200 hover:bg-slate-300 text-slate-900 rounded-xl py-2.5 px-3 text-xs font-bold flex flex-col items-center justify-center gap-0.5'
+                          },
+                            h('span', { className: 'whitespace-nowrap' }, 'REGULAR T-HUNT'),
+                            h('span', { className: 'tabular-nums opacity-90' }, ro + ' / ' + rc)
                           )
                         )
                       );
